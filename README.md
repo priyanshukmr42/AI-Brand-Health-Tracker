@@ -86,6 +86,17 @@ Shows how positive reviews and review counts change every quarter.
 ### 5. Review Explorer
 Allows users to search and read individual customer reviews.
 
+### 6. Model Evaluation
+
+Evaluates VADER using 198 manually labelled customer reviews.
+It shows:
+- Accuracy
+- Precision, recall and F1-score
+- Confusion matrix
+- Reviews where VADER predictions differ from manual labels
+
+The evaluation results are saved in `evaluation_results.csv`.
+
 ## How Does It Suggest Improvements?
 
 The project checks which topics have more negative reviews for Apple compared to Samsung and Xiaomi.
